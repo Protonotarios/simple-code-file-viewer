@@ -1,0 +1,11 @@
+name: Feature idea
+description: Please ask here before writing any code
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need, and why?
+      description: The plugin is meant to stay small, so not every good idea will fit.
+    validations:
+      required: true
