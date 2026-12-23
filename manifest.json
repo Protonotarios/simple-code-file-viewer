@@ -1,7 +1,7 @@
 {
   "id": "simple-code-file-viewer",
   "name": "Simple Code File Viewer",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "minAppVersion": "1.12.7",
   "description": "View and edit code files with syntax highlighting. Choose which file extensions appear in the file explorer, instead of showing them all.",
   "author": "Protonotarios",
