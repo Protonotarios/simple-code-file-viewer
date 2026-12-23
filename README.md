@@ -4,6 +4,10 @@ View and edit code files inside [Obsidian](https://obsidian.md), and choose exac
 
 Obsidian hides files it does not recognise, unless you turn on **Detect all file extensions**, which shows everything. With this plugin you list only the extensions you want, for example `py, sh, yaml`. Those files appear in the file explorer and open in a code editor with syntax highlighting. Everything else stays hidden.
 
+![Code files listed in the file explorer](https://raw.githubusercontent.com/Protonotarios/simple-code-file-viewer/HEAD/docs/images/explorer.png)
+
+![A Python script open in the editor](https://raw.githubusercontent.com/Protonotarios/simple-code-file-viewer/HEAD/docs/images/editor.png)
+
 The plugin does not run code. It makes no network requests and collects no data.
 
 ## Quick start
@@ -12,6 +16,8 @@ The plugin does not run code. It makes no network requests and collects no data.
 2. Open **Settings → Simple Code File Viewer** and list your extensions, separated by commas. The default is `py, sh`.
 3. Restart Obsidian.
 4. Click a file in the file explorer. Changes are saved automatically, as with notes.
+
+![Plugin settings](https://raw.githubusercontent.com/Protonotarios/simple-code-file-viewer/HEAD/docs/images/settings.png)
 
 ### Extensions
 
